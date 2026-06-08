@@ -1551,9 +1551,6 @@ The AGPL-3.0 license requires that:
 - Any modifications to the software must be made available under the same license
 - If you run a modified version on a server, you must make the source code available to users
 - Commercial deployments may require a separate commercial license
-
-See the [LICENSE](LICENSE) file for full details.
-
 ---
 
 **Built with FastAPI, powered by AI, designed for scale.**
