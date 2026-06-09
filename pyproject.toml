@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.12"
 license = "AGPL-3.0-only"
 authors = [
-    {name = "Ali Shaheen", email = "ashaheen@workhub.ai"}
+    {name = "Jean", email = ""}
 ]
 keywords = ["ai", "sales", "automation", "email", "phone", "linkedin", "sdr", "outbound", "campaigns"]
 classifiers = [
